@@ -1,0 +1,3 @@
+cryptography>=42,<47
+Pillow>=10,<13
+numpy>=1.26,<3
